@@ -26,6 +26,7 @@ gtag('config', 'G-CY2PR5GTS8');
 <meta name="theme-color" content="#071426">
 
 <link rel="canonical" href="https://riyap1072008-rgb.github.io/riya-creative-web-studio/">
+<link rel="icon" type="image/png" href="images/my-logo.png">
 
 <meta property="og:title" content="Riya Prajapati | Website Maker & Website Designer">
 <meta property="og:description" content="Creative Web Studio by Riya Prajapati. Explore modern, responsive websites for businesses, portfolios and creative projects.">
@@ -104,6 +105,8 @@ a {
     color: inherit;
 }
 
+/* HEADER */
+
 header {
     position: sticky;
     top: 0;
@@ -116,6 +119,16 @@ header {
     padding: 17px 6%;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
+}
+
+/* LOGO */
+
+.logo {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    display: block;
+    flex-shrink: 0;
 }
 
 .brand {
@@ -159,6 +172,8 @@ nav a.active {
     background: var(--gold);
     color: #071426;
 }
+
+/* HERO */
 
 .hero {
     min-height: 580px;
@@ -241,6 +256,8 @@ h1 span, h2 span {
     color: #071426;
 }
 
+/* SECTIONS */
+
 section.content-section {
     padding: 75px 7%;
 }
@@ -277,6 +294,8 @@ section.content-section {
     color: var(--muted);
     margin-bottom: 15px;
 }
+
+/* CARDS */
 
 .grid {
     display: grid;
@@ -339,6 +358,8 @@ section.content-section {
     color: var(--gold);
 }
 
+/* PROCESS */
+
 .process {
     max-width: 900px;
     margin: auto;
@@ -366,6 +387,8 @@ section.content-section {
     font-size: 14px;
 }
 
+/* CTA */
+
 .cta {
     text-align: center;
     padding: 65px 20px;
@@ -384,6 +407,8 @@ section.content-section {
     margin-bottom: 23px;
 }
 
+/* FOOTER */
+
 footer {
     padding: 28px 15px;
     text-align: center;
@@ -395,6 +420,8 @@ footer {
 footer span {
     color: var(--gold);
 }
+
+/* FLOATING CONTACT */
 
 .floating-contact {
     position: fixed;
@@ -410,6 +437,8 @@ footer span {
     font-size: 13px;
     box-shadow: 0 5px 20px var(--shadow);
 }
+
+/* TABLET */
 
 @media(max-width:850px) {
 
@@ -427,10 +456,18 @@ footer span {
     }
 }
 
+/* MOBILE */
+
 @media(max-width:560px) {
 
     header {
         padding: 15px 4%;
+        justify-content: center;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
     }
 
     nav {
@@ -442,7 +479,6 @@ footer span {
     }
 
     .brand {
-        width: 100%;
         text-align: center;
     }
 
@@ -469,6 +505,8 @@ footer span {
 <body>
 
 <header>
+
+    <img src="images/my-logo.png" alt="Riya Creative Web Studio Logo" class="logo">
 
     <a href="index.html" class="brand">
         MS. RIYA PRAJAPATI
@@ -636,8 +674,6 @@ footer span {
 
     <div class="grid">
 
-        <!-- LIVE PROJECT 1 -->
-
         <article class="item-card">
             <div class="item-icon">⚡</div>
             <p class="project-status live">● LIVE PROJECT</p>
@@ -653,8 +689,6 @@ footer span {
                 Visit Live Website ↗
             </a>
         </article>
-
-        <!-- LIVE PROJECT 2 -->
 
         <article class="item-card">
             <div class="item-icon">💅</div>
@@ -672,8 +706,6 @@ footer span {
             </a>
         </article>
 
-        <!-- UPCOMING PROJECT 1 -->
-
         <article class="item-card">
             <div class="item-icon">🧵</div>
             <p class="project-status upcoming">◷ COMING SOON</p>
@@ -685,8 +717,6 @@ footer span {
             </p>
             <span class="text-link">Website Under Development</span>
         </article>
-
-        <!-- UPCOMING PROJECT 2 -->
 
         <article class="item-card">
             <div class="item-icon">🍽️</div>
@@ -700,8 +730,6 @@ footer span {
             <span class="text-link">Website Under Development</span>
         </article>
 
-        <!-- UPCOMING PROJECT 3 -->
-
         <article class="item-card">
             <div class="item-icon">💻</div>
             <p class="project-status upcoming">◷ COMING SOON</p>
@@ -713,8 +741,6 @@ footer span {
             </p>
             <span class="text-link">Website Under Development</span>
         </article>
-
-        <!-- YOUR NEXT PROJECT -->
 
         <article class="item-card">
             <div class="item-icon">🚀</div>
